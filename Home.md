@@ -1,0 +1,1 @@
+WiredCast mirrors an iPhone or iPad on Windows over USB-C or a local network. Start with the [Windows download](https://github.com/wadud-abbasi/WiredCast/releases/latest).

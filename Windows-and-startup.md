@@ -30,9 +30,15 @@ WiredCast provides up to eight receiver slots. Available bandwidth and decoding 
 1. WiredCast starts in the notification area at Windows sign-in. Setup adds a sign-in task for the installing account. It runs without administrator rights and checks the Windows Startup apps setting. Windows can delay the regular startup entry. Only one receiver starts.
 2. Right-click the WiredCast icon near the clock and select Open WiredCast. You can also double-click the icon or search for WiredCast in Start.
 3. Change Start WiredCast at sign-in to enable or disable automatic launch. WiredCast stays listed in Task Manager under Startup apps. Reopen the tray menu to see changes made there.
-4. All devices share one WiredCast icon. Choose Stop all KVM input to release control without ending video. Select KVM settings for the current device. Open Help for the user guide or logs.
+4. All devices share one WiredCast icon. Choose Stop all KVM input to release control without ending video. To adjust input, choose Open WiredCast, select the device tab and click KVM settings under the preview.
 5. Close the main menu to hide it. Restart WiredCast ends active sessions and starts the app again. Exit WiredCast stops the receivers and releases sharing.
 
-![Notification menu with sign-in, settings, restart and exit controls](https://raw.githubusercontent.com/wadud-abbasi/WiredCast/main/docs/images/tray.png)
+![Notification menu with sign-in, Help, restart and exit controls](https://raw.githubusercontent.com/wadud-abbasi/WiredCast/main/docs/images/tray.png)
+
+## Get help
+
+Right-click the WiredCast icon near the clock and open Help. User guide, [Frequently asked questions](https://github.com/wadud-abbasi/WiredCast/wiki/Frequently-asked-questions) and [Documentation](https://github.com/wadud-abbasi/WiredCast/wiki/Documentation) open the wiki in your default browser. Open logs folder opens File Explorer on this PC. See [Logs and tests](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Troubleshooting.md#logs-and-tests) for help choosing a log.
+
+![Help menu with the three wiki pages and Open logs folder](https://raw.githubusercontent.com/wadud-abbasi/WiredCast/main/docs/images/help.png)
 
 [Configure KVM](https://github.com/wadud-abbasi/WiredCast/wiki/KVM) · [Multi-USB investigation](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Multi-USB.md)

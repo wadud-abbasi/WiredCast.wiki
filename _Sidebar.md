@@ -1,5 +1,7 @@
 [WiredCast guide](https://github.com/wadud-abbasi/WiredCast/wiki)
 
+[Frequently asked questions](https://github.com/wadud-abbasi/WiredCast/wiki/Frequently-asked-questions) | [Documentation](https://github.com/wadud-abbasi/WiredCast/wiki/Documentation)
+
 1. [Install or update WiredCast](https://github.com/wadud-abbasi/WiredCast/wiki/Installation) on Windows x64.
 2. [Connect your device](https://github.com/wadud-abbasi/WiredCast/wiki/Connections) over USB-C, Ethernet or Wi-Fi.
 3. [Manage devices and windows](https://github.com/wadud-abbasi/WiredCast/wiki/Windows-and-startup), use full screen or change sign-in behavior.

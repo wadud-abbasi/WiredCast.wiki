@@ -2,7 +2,7 @@ Mirroring and control are separate. Set up KVM only if you want to send input or
 
 ## Diagnostics and first use
 
-1. Open KVM settings and select Diagnostics.
+1. Open WiredCast, select the device tab and click KVM settings below the preview. Select Diagnostics.
 2. Choose Set up input. This prepares Python and the Apple connection libraries for your account. No separate Git, Xcode or Bluetooth setup is required.
 3. Attach one unlocked iPad over USB and trust this computer. Under Connection, select USB cable, choose Discover and select its device code. Record which iPad the code identifies.
 4. Return to Diagnostics and choose Check connection. If the Developer Mode setting is hidden on the iPad, choose Show Developer Mode.
@@ -29,4 +29,4 @@ Choose Start control to save and connect. The Start control when mirroring conne
 
 ![Layout panel placing the physical iPad to the left of the Windows monitors](https://raw.githubusercontent.com/wadud-abbasi/WiredCast/main/docs/images/layout.png)
 
-[Share files](https://github.com/wadud-abbasi/WiredCast/wiki/Clipboard-and-files) · [Input troubleshooting](https://github.com/wadud-abbasi/WiredCast/blob/main/kvm/README.md)
+[Share files](https://github.com/wadud-abbasi/WiredCast/wiki/Clipboard-and-files) · [Input troubleshooting](https://github.com/wadud-abbasi/WiredCast/blob/main/kvm/README.md#troubleshooting)

@@ -7,7 +7,7 @@
 Universal Clipboard is optional. Only one iPad can share the Windows clipboard at a time. New copies can replace clipboard contents even when another window is active. Stop sharing before copying sensitive material.
 
 - To the device — Click Send files to choose files, drag them onto the picture or button, or copy them in Explorer. Choose Find apps to also save dropped documents in the selected app’s WiredCast folder under On My iPad.
-- Messages — Turn on Documents, including PDFs and Word files to request Paste after a document drop. Focus the message field first. For mixed drops, enable both paste options. Verify the draft before sending. If Messages ignores a document, paste it into Files and share it from there.
+- Messages — Turn on Documents, including PDFs and Word files to request Paste after a document drop. Focus the message field first. For mixed drops, enable both paste options. Verify the draft before sending. If Messages ignores a document, paste it into Files and share it from there. See [Messages attachment instructions](https://github.com/wadud-abbasi/WiredCast/blob/main/kvm/README.md#attach-files-in-messages).
 - To Windows — Copy in Files or Photos, then drag Drag file from device into Explorer. Hover for the filename. A name such as `Device-1.docx` means the source app supplied Word document data without a usable filename. It is the first staged item in that copy.
 - Limits — Up to 32 files and 32 MiB per transfer. Zip folders first. Save incoming files outside the temporary cache to keep them.
 

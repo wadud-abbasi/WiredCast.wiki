@@ -2,7 +2,7 @@
 
 | Connection | What to do |
 | --- | --- |
-| Ethernet or Wi-Fi | Join the same local network as the PC. Disconnect USB for automatic LAN selection on the first receiver. Allow local Bonjour discovery. |
+| Ethernet or Wi-Fi | Join the same local network as the PC. Disconnect USB for automatic LAN selection on the first receiver. Allow local [Bonjour discovery](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Architecture.md#discovery). |
 | USB-C with PC internet sharing | Use a data cable, unlock the iPad, trust the PC and approve the sharing prompt if requested. Wait for the USB network to become ready, then select WiredCast in Screen Mirroring. USB networking is experimental and currently targets Apple product ID 12AB. |
 | Direct USB capture | Open USB connection and select Return to direct USB capture. Unlock the trusted iPad and select it if prompted. This video-only mode uses the USB capture driver and does not share PC internet. |
 

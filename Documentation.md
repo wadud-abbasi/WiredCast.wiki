@@ -26,4 +26,4 @@ Start with the [illustrated user guide](https://github.com/wadud-abbasi/WiredCas
 
 ## Release notes
 
-[1.0.2](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.2.md) · [1.0.1](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.1.md) · [1.0](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.md) · [Downloads and checksums](https://github.com/wadud-abbasi/WiredCast/releases)
+[1.0.3](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.3.md) · [1.0.2](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.2.md) · [1.0.1](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.1.md) · [1.0](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Release-1.0.md) · [Downloads and checksums](https://github.com/wadud-abbasi/WiredCast/releases)

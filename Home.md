@@ -2,7 +2,7 @@
 
 Mirror an iPhone or iPad in a Windows window. You can start with Screen Mirroring alone and add keyboard and mouse control later.
 
-[Download the Windows installer](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.2/WiredCast-Setup-1.0.2-x64.exe) · [ZIP and checksums](https://github.com/wadud-abbasi/WiredCast/releases/tag/v1.0.2) · [Report a problem](https://github.com/wadud-abbasi/WiredCast/issues)
+[Download the Windows installer](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.3/WiredCast-Setup-1.0.3-x64.exe) · [ZIP and checksums](https://github.com/wadud-abbasi/WiredCast/releases/tag/v1.0.3) · [Report a problem](https://github.com/wadud-abbasi/WiredCast/issues)
 
 [Frequently asked questions](https://github.com/wadud-abbasi/WiredCast/wiki/Frequently-asked-questions) | [Documentation](https://github.com/wadud-abbasi/WiredCast/wiki/Documentation)
 

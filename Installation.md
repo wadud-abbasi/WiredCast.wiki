@@ -4,10 +4,10 @@ Use Windows x64 with .NET Framework 4.8. Setup needs an internet connection and 
 
 ## Install or upgrade
 
-1. [Download the Windows installer](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.2/WiredCast-Setup-1.0.2-x64.exe) and [SHA256SUMS.txt](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.2/SHA256SUMS.txt). The installer is unsigned. In PowerShell, run the command below from the download folder. Compare the hash with the entry for the same filename before continuing.
+1. [Download the Windows installer](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.3/WiredCast-Setup-1.0.3-x64.exe) and [SHA256SUMS.txt](https://github.com/wadud-abbasi/WiredCast/releases/download/v1.0.3/SHA256SUMS.txt). The installer is unsigned. In PowerShell, run the command below from the download folder. Compare the hash with the entry for the same filename before continuing.
 
    ```powershell
-   Get-FileHash .\WiredCast-Setup-1.0.2-x64.exe -Algorithm SHA256
+   Get-FileHash .\WiredCast-Setup-1.0.3-x64.exe -Algorithm SHA256
    ```
 
 2. If upgrading, right-click WiredCast near the clock and choose Exit WiredCast. Exit any separately launched KVM sessions. This disconnects active mirrors and releases USB sharing.
@@ -19,11 +19,11 @@ Use Windows x64 with .NET Framework 4.8. Setup needs an internet connection and 
 
 ## ZIP installation
 
-Download the named Windows ZIP from [Releases](https://github.com/wadud-abbasi/WiredCast/releases/tag/v1.0.2), check its SHA-256 digest, extract the entire folder and run `Install.cmd`. The ZIP includes compiled programs. GitHub's automatic source archives require a [developer build](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Build.md).
+Download the named Windows ZIP from [Releases](https://github.com/wadud-abbasi/WiredCast/releases/tag/v1.0.3), check its SHA-256 digest, extract the entire folder and run `Install.cmd`. The ZIP includes compiled programs. GitHub's automatic source archives require a [developer build](https://github.com/wadud-abbasi/WiredCast/blob/main/docs/Build.md).
 
 ## Installed files
 
-Setup puts the program and local reference files in `%ProgramFiles%\WiredCast\1.0.2`. Preferences stay in your Windows profile. Open Help from the tray to read the guide, [FAQ](https://github.com/wadud-abbasi/WiredCast/wiki/Frequently-asked-questions) or [documentation index](https://github.com/wadud-abbasi/WiredCast/wiki/Documentation) in your default browser. Open logs folder uses File Explorer.
+Setup puts the program and local reference files in `%ProgramFiles%\WiredCast\1.0.3`. Preferences stay in your Windows profile. Open Help from the tray to read the guide, [FAQ](https://github.com/wadud-abbasi/WiredCast/wiki/Frequently-asked-questions) or [documentation index](https://github.com/wadud-abbasi/WiredCast/wiki/Documentation) in your default browser. Open logs folder uses File Explorer.
 
 ## Uninstall
 
